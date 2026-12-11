@@ -369,6 +369,7 @@ Thank you for visiting
 | [3894-traffic-signal-color](https://github.com/parthivu1309/DSA/tree/master/3894-traffic-signal-color) |
 | [3922-minimum-flips-to-make-binary-string-coherent](https://github.com/parthivu1309/DSA/tree/master/3922-minimum-flips-to-make-binary-string-coherent) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/parthivu1309/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/parthivu1309/DSA/tree/master/3983-subsequence-after-one-replacement) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/parthivu1309/DSA/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [4006-count-valid-prefixes](https://github.com/parthivu1309/DSA/tree/master/4006-count-valid-prefixes) |
 ## Sliding Window
@@ -442,6 +443,7 @@ Thank you for visiting
 | [2149-rearrange-array-elements-by-sign](https://github.com/parthivu1309/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/parthivu1309/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/parthivu1309/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3983-subsequence-after-one-replacement](https://github.com/parthivu1309/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
