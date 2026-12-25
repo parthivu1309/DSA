@@ -235,6 +235,7 @@ Thank you for visiting
 | [0301-remove-invalid-parentheses](https://github.com/parthivu1309/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/parthivu1309/DSA/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/parthivu1309/DSA/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/parthivu1309/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/parthivu1309/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/parthivu1309/DSA/tree/master/1096-brace-expansion-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/parthivu1309/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -306,6 +307,7 @@ Thank you for visiting
 | [0268-missing-number](https://github.com/parthivu1309/DSA/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/parthivu1309/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/parthivu1309/DSA/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/parthivu1309/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/parthivu1309/DSA/tree/master/0877-stone-game) |
 | [1248-count-number-of-nice-subarrays](https://github.com/parthivu1309/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1352-product-of-the-last-k-numbers](https://github.com/parthivu1309/DSA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -552,6 +554,7 @@ Thank you for visiting
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/parthivu1309/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0463-island-perimeter](https://github.com/parthivu1309/DSA/tree/master/0463-island-perimeter) |
 | [0543-diameter-of-binary-tree](https://github.com/parthivu1309/DSA/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/parthivu1309/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/parthivu1309/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/parthivu1309/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/parthivu1309/DSA/tree/master/1267-count-servers-that-communicate) |
@@ -589,6 +592,7 @@ Thank you for visiting
 | ------- |
 | [0136-single-number](https://github.com/parthivu1309/DSA/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/parthivu1309/DSA/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/parthivu1309/DSA/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/parthivu1309/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/parthivu1309/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3827-count-monobit-integers](https://github.com/parthivu1309/DSA/tree/master/3827-count-monobit-integers) |
