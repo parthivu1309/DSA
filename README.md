@@ -121,6 +121,7 @@ Thank you for visiting
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/parthivu1309/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/parthivu1309/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3951-minimum-energy-to-maintain-brightness](https://github.com/parthivu1309/DSA/tree/master/3951-minimum-energy-to-maintain-brightness) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/parthivu1309/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3975-filter-occupied-intervals](https://github.com/parthivu1309/DSA/tree/master/3975-filter-occupied-intervals) |
 ## Dynamic Programming
 |  |
@@ -641,6 +642,7 @@ Thank you for visiting
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/parthivu1309/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/parthivu1309/DSA/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3862-find-the-smallest-balanced-index](https://github.com/parthivu1309/DSA/tree/master/3862-find-the-smallest-balanced-index) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/parthivu1309/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
