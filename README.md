@@ -71,6 +71,7 @@ Thank you for visiting
 | [1882-process-tasks-using-servers](https://github.com/parthivu1309/DSA/tree/master/1882-process-tasks-using-servers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/parthivu1309/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/parthivu1309/DSA/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/parthivu1309/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/parthivu1309/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/parthivu1309/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/parthivu1309/DSA/tree/master/2104-sum-of-subarray-ranges) |
@@ -271,6 +272,7 @@ Thank you for visiting
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/parthivu1309/DSA/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/parthivu1309/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/parthivu1309/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/parthivu1309/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/parthivu1309/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/parthivu1309/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/parthivu1309/DSA/tree/master/2301-match-substring-after-replacement) |
@@ -381,6 +383,7 @@ Thank you for visiting
 | [1903-largest-odd-number-in-string](https://github.com/parthivu1309/DSA/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/parthivu1309/DSA/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/parthivu1309/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/parthivu1309/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/parthivu1309/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/parthivu1309/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/parthivu1309/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -623,6 +626,7 @@ Thank you for visiting
 | [0451-sort-characters-by-frequency](https://github.com/parthivu1309/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0992-subarrays-with-k-different-integers](https://github.com/parthivu1309/DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [1267-count-servers-that-communicate](https://github.com/parthivu1309/DSA/tree/master/1267-count-servers-that-communicate) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/parthivu1309/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3843-first-element-with-unique-frequency](https://github.com/parthivu1309/DSA/tree/master/3843-first-element-with-unique-frequency) |
 | [3866-first-unique-even-element](https://github.com/parthivu1309/DSA/tree/master/3866-first-unique-even-element) |
 | [4006-count-valid-prefixes](https://github.com/parthivu1309/DSA/tree/master/4006-count-valid-prefixes) |
