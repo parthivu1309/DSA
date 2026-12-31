@@ -746,6 +746,7 @@ Thank you for visiting
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/parthivu1309/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/parthivu1309/DSA/tree/master/1791-find-center-of-star-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/parthivu1309/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/parthivu1309/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
