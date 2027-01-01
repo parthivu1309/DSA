@@ -431,6 +431,7 @@ Thank you for visiting
 | [0162-find-peak-element](https://github.com/parthivu1309/DSA/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/parthivu1309/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/parthivu1309/DSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/parthivu1309/DSA/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/parthivu1309/DSA/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/parthivu1309/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/parthivu1309/DSA/tree/master/0704-binary-search) |
@@ -818,4 +819,8 @@ Thank you for visiting
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/parthivu1309/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/parthivu1309/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
